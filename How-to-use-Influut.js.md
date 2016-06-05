@@ -5,3 +5,6 @@ You just add Influut.js above your body-closing tag and you're ready to go. Ther
 
 
 <pre>&lt;script src="https://raw.githubusercontent.com/brechtknecht/influut.js/master/js/index.js"&gt;&lt;/script&gt;</pre>
+
+Alternatively you can download Influut.js from the repository and import it by yourself.
+<pre>&lt;script src="js/influut.js"&gt;&lt;/script&gt;</pre>
